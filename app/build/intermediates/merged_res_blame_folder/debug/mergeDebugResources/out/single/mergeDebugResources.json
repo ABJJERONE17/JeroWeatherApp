@@ -1,0 +1,122 @@
+[
+    {
+        "merged": "com.example.weatherapp-debug-40:/drawable_card_background.xml.flat",
+        "source": "com.example.weatherapp-main-42:/drawable/card_background.xml"
+    },
+    {
+        "merged": "com.example.weatherapp-debug-40:/xml_data_extraction_rules.xml.flat",
+        "source": "com.example.weatherapp-main-42:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.example.weatherapp-debug-40:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.weatherapp-main-42:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.weatherapp-debug-40:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.example.weatherapp-main-42:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.example.weatherapp-debug-40:/drawable_button_background.xml.flat",
+        "source": "com.example.weatherapp-main-42:/drawable/button_background.xml"
+    },
+    {
+        "merged": "com.example.weatherapp-debug-40:/xml_backup_rules.xml.flat",
+        "source": "com.example.weatherapp-main-42:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.example.weatherapp-debug-40:/layout_item_forecast.xml.flat",
+        "source": "com.example.weatherapp-main-42:/layout/item_forecast.xml"
+    },
+    {
+        "merged": "com.example.weatherapp-debug-40:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.weatherapp-main-42:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.weatherapp-debug-40:/layout_item_forecast_slot.xml.flat",
+        "source": "com.example.weatherapp-main-42:/layout/item_forecast_slot.xml"
+    },
+    {
+        "merged": "com.example.weatherapp-debug-40:/drawable_gradient_bg.xml.flat",
+        "source": "com.example.weatherapp-main-42:/drawable/gradient_bg.xml"
+    },
+    {
+        "merged": "com.example.weatherapp-debug-40:/drawable_gradient_cloudy.xml.flat",
+        "source": "com.example.weatherapp-main-42:/drawable/gradient_cloudy.xml"
+    },
+    {
+        "merged": "com.example.weatherapp-debug-40:/drawable_gradient_thunder.xml.flat",
+        "source": "com.example.weatherapp-main-42:/drawable/gradient_thunder.xml"
+    },
+    {
+        "merged": "com.example.weatherapp-debug-40:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "com.example.weatherapp-main-42:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.weatherapp-debug-40:/drawable_gradient_misty.xml.flat",
+        "source": "com.example.weatherapp-main-42:/drawable/gradient_misty.xml"
+    },
+    {
+        "merged": "com.example.weatherapp-debug-40:/drawable_gradient_snowy.xml.flat",
+        "source": "com.example.weatherapp-main-42:/drawable/gradient_snowy.xml"
+    },
+    {
+        "merged": "com.example.weatherapp-debug-40:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "com.example.weatherapp-main-42:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.weatherapp-debug-40:/drawable_gradient_rainy.xml.flat",
+        "source": "com.example.weatherapp-main-42:/drawable/gradient_rainy.xml"
+    },
+    {
+        "merged": "com.example.weatherapp-debug-40:/drawable_search_background.xml.flat",
+        "source": "com.example.weatherapp-main-42:/drawable/search_background.xml"
+    },
+    {
+        "merged": "com.example.weatherapp-debug-40:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "com.example.weatherapp-main-42:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.weatherapp-debug-40:/drawable_gradient_clear.xml.flat",
+        "source": "com.example.weatherapp-main-42:/drawable/gradient_clear.xml"
+    },
+    {
+        "merged": "com.example.weatherapp-debug-40:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.example.weatherapp-main-42:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.example.weatherapp-debug-40:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.weatherapp-main-42:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.weatherapp-debug-40:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.example.weatherapp-main-42:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.weatherapp-debug-40:/layout_activity_forecast_detail.xml.flat",
+        "source": "com.example.weatherapp-main-42:/layout/activity_forecast_detail.xml"
+    },
+    {
+        "merged": "com.example.weatherapp-debug-40:/layout_activity_main.xml.flat",
+        "source": "com.example.weatherapp-main-42:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.weatherapp-debug-40:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "com.example.weatherapp-main-42:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.weatherapp-debug-40:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.weatherapp-main-42:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.weatherapp-debug-40:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.weatherapp-main-42:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.weatherapp-debug-40:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.weatherapp-main-42:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.weatherapp-debug-40:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "com.example.weatherapp-main-42:/mipmap-xxxhdpi/ic_launcher.webp"
+    }
+]

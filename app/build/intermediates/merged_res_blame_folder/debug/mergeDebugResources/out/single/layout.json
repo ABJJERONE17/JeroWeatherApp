@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "com.example.weatherapp-mergeDebugResources-39:/layout/item_forecast.xml",
+        "source": "com.example.weatherapp-main-42:/layout/item_forecast.xml"
+    },
+    {
+        "merged": "com.example.weatherapp-mergeDebugResources-39:/layout/activity_main.xml",
+        "source": "com.example.weatherapp-main-42:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.weatherapp-mergeDebugResources-39:/layout/item_forecast_slot.xml",
+        "source": "com.example.weatherapp-main-42:/layout/item_forecast_slot.xml"
+    },
+    {
+        "merged": "com.example.weatherapp-mergeDebugResources-39:/layout/activity_forecast_detail.xml",
+        "source": "com.example.weatherapp-main-42:/layout/activity_forecast_detail.xml"
+    }
+]
